@@ -160,16 +160,6 @@ See `.env.example` for the full list. Key variables:
 
 ---
 
-## Documentation
-
-- `docs/ARCHITECTURE.md` — System architecture overview
-- `docs/SYSTEM_FLOWCHARTS.md` — Detailed flow diagrams (Mermaid)
-- `docs/SECURITY_HARDENING.md` — Security measures and changelog
-- `docs/IPF_SYNTHETIC_POPULATION.md` — Population generation methodology
-- `docs/MONTE_CARLO_CV.md` — **Monte Carlo CV stopping criterion with Weighted Composite Index**
-
----
-
 ## License
 
 [MIT License](LICENSE)
